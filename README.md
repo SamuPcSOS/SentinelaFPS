@@ -108,7 +108,9 @@ In `%APPDATA%\SentinelaFPS`: settings, each game's "normal" and the history. Not
 
 I'm a student and I built Sentinela FPS without even having a PC of my own. With your support, I can buy my own PC and create even more projects like this one.
 
-- **Pix (Brazil, Itaú):** `fac98fe7-8eeb-4c77-b272-daf82250155e`
+If you're in Brazil, you can transfer from any bank to my Pix key (Itaú):
+
+`fac98fe7-8eeb-4c77-b272-daf82250155e`
 
 Every bit helps, even a ⭐ on the repository!
 
