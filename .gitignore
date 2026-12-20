@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.installed
+build/
+dist/
+*.spec
+PresentMon*.exe

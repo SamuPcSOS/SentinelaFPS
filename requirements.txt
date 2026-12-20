@@ -1,0 +1,4 @@
+psutil>=5.9
+nvidia-ml-py>=12.535
+WMI>=1.5.1
+pywin32>=306
