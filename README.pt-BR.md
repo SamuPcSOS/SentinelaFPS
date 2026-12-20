@@ -68,7 +68,7 @@ Quase nada. Sem jogo aberto, ele só olha qual janela está na frente a cada 3 s
 
 ## Baixar e usar
 
-1. Entre em **[Releases](../../releases/latest)** e baixe o **`SentinelaFPS.exe`**.
+1. Entre em **[Releases](https://github.com/SamuPcSOS/SentinelaFPS/releases)** e baixe o **`SentinelaFPS.exe`**.
 2. Dê dois cliques. Pronto, não precisa instalar nada.
 3. O Windows pode mostrar **"O Windows protegeu o computador"**. Isso acontece com todo programa novo que não tem assinatura digital (que é paga). Clique em **Mais informações → Executar assim mesmo**. O código está todo aqui, aberto, para quem quiser conferir.
 

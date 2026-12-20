@@ -68,7 +68,7 @@ Barely. With no game open, it only checks which window is in front every 3 secon
 
 ## Download and run
 
-1. Go to **[Releases](../../releases/latest)** and download **`SentinelaFPS.exe`**.
+1. Go to **[Releases](https://github.com/SamuPcSOS/SentinelaFPS/releases)** and download **`SentinelaFPS.exe`**.
 2. Double-click it. That's it, no installation needed.
 3. Windows may show **"Windows protected your PC"**. That happens with every new program that doesn't have a paid digital signature. Click **More info → Run anyway**. The full source code is right here if you want to check it.
 
